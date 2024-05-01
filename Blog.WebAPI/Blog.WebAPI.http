@@ -1,0 +1,6 @@
+@RMAC.WebAPI_HostAddress = http://localhost:5107
+
+GET {{RMAC.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,17 @@
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.DataAccess.deps.json
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.DataAccess.runtimeconfig.json
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.DataAccess.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.DataAccess.pdb
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.Entities.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/bin/Debug/net8.0/RMAC.Entities.pdb
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.csproj.AssemblyReference.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.AssemblyInfoInputs.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.AssemblyInfo.cs
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.csproj.CoreCompileInputs.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.csproj.CopyComplete
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/refint/RMAC.DataAccess.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.pdb
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/RMAC.DataAccess.genruntimeconfig.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.DataAccess/obj/Debug/net8.0/ref/RMAC.DataAccess.dll

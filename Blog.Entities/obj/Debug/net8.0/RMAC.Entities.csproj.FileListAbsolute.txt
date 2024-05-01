@@ -1,0 +1,14 @@
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/bin/Debug/net8.0/RMAC.Entities.deps.json
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/bin/Debug/net8.0/RMAC.Entities.runtimeconfig.json
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/bin/Debug/net8.0/RMAC.Entities.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/bin/Debug/net8.0/RMAC.Entities.pdb
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.csproj.AssemblyReference.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.AssemblyInfoInputs.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.AssemblyInfo.cs
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.csproj.CoreCompileInputs.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/refint/RMAC.Entities.dll
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.pdb
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/RMAC.Entities.genruntimeconfig.cache
+/Users/leventkoman/RiderProjects/RMAC/RMAC.Entities/obj/Debug/net8.0/ref/RMAC.Entities.dll

@@ -1,0 +1,70 @@
+using Blog.Business.Mapping;
+using Blog.Business.Services.Abstract;
+using Blog.Business.Services.Concrete;
+using Microsoft.EntityFrameworkCore;
+using Blog.DataAccess;
+using Blog.DataAccess.Repositories;
+using Blog.Entities.Entities;
+using Blog.Business.Helpers;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+
+builder.Services.AddControllers();
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services.AddAutoMapper(typeof (MapProfile));
+
+builder.Services.AddTransient<IAuthService, AuthService>();
+builder.Services.AddScoped<IGenericRepository<Slider>, GenericRepository<Slider>>();
+builder.Services.AddScoped<IBaseService<Slider>, BaseService<Slider>>();
+builder.Services.AddScoped<IGenericRepository<Contact>, GenericRepository<Contact>>();
+builder.Services.AddScoped<IBaseService<Contact>, BaseService<Contact>>();
+builder.Services.AddScoped<IGenericRepository<Category>, GenericRepository<Category>>();
+builder.Services.AddScoped<IBaseService<Category>, BaseService<Category>>();
+builder.Services.AddScoped<IBaseService<About>, BaseService<About>>();
+builder.Services.AddScoped<IGenericRepository<About>, GenericRepository<About>>();
+builder.Services.AddScoped<IBaseService<Article>, BaseService<Article>>();
+builder.Services.AddScoped<IGenericRepository<Article>, GenericRepository<Article>>();
+
+builder.Services.AddIdentity<User, Role>(options =>
+{
+    options.User.RequireUniqueEmail = true;
+    options.User.AllowedUserNameCharacters = "leventKOMAN1234!_*";
+
+    options.Password.RequiredLength = 8;
+    options.Password.RequireDigit = true;
+    options.Password.RequireLowercase = true;
+    options.Password.RequireUppercase = true;
+    options.Password.RequireNonAlphanumeric = true;
+
+    options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromDays(14);
+    options.Lockout.MaxFailedAccessAttempts = 3;
+}).AddEntityFrameworkStores<DataContext>()
+    .AddPasswordValidator<PasswordValidator>()
+    .AddErrorDescriber<ErrorDescriber>();
+
+builder.Services.AddDbContext<DataContext>(x =>
+    x.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")
+    ));
+
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+
+app.UseAuthentication();
+app.UseAuthorization();
+
+app.MapControllers();
+app.Run();
+
