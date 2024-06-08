@@ -67,6 +67,53 @@ namespace Blog.DataAccess.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Abouts");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("a0e6c0e7-a2e9-4bbe-ad50-bbb9e5b0e90a"),
+                            CreatedAt = new DateTime(2024, 5, 29, 19, 22, 22, 318, DateTimeKind.Utc).AddTicks(5280),
+                            Description = "desctiption for title1",
+                            ImageUrl = "localhost:4200/1",
+                            IsDeleted = false,
+                            Title = "Deneme1"
+                        },
+                        new
+                        {
+                            Id = new Guid("de337919-6ff2-488e-b5ae-b0cd53155b61"),
+                            CreatedAt = new DateTime(2024, 5, 29, 19, 22, 22, 318, DateTimeKind.Utc).AddTicks(5290),
+                            Description = "desctiption for title2",
+                            ImageUrl = "localhost:4200/2",
+                            IsDeleted = false,
+                            Title = "Deneme2"
+                        },
+                        new
+                        {
+                            Id = new Guid("8b140ec4-2c73-46aa-895f-79eb13e567df"),
+                            CreatedAt = new DateTime(2024, 5, 29, 19, 22, 22, 318, DateTimeKind.Utc).AddTicks(5290),
+                            Description = "desctiption for title3",
+                            ImageUrl = "localhost:4200/3",
+                            IsDeleted = false,
+                            Title = "Deneme3"
+                        },
+                        new
+                        {
+                            Id = new Guid("5a289daf-80d4-4528-99ab-8e4618a40fd4"),
+                            CreatedAt = new DateTime(2024, 5, 29, 19, 22, 22, 318, DateTimeKind.Utc).AddTicks(5300),
+                            Description = "desctiption for title4",
+                            ImageUrl = "localhost:4200/3",
+                            IsDeleted = false,
+                            Title = "Deneme4"
+                        },
+                        new
+                        {
+                            Id = new Guid("5893c499-b4c5-4c2c-b8e6-6923069ec817"),
+                            CreatedAt = new DateTime(2024, 5, 29, 19, 22, 22, 318, DateTimeKind.Utc).AddTicks(5300),
+                            Description = "desctiption for title4",
+                            ImageUrl = "localhost:4200/3",
+                            IsDeleted = false,
+                            Title = "Deneme4"
+                        });
                 });
 
             modelBuilder.Entity("Blog.Entities.Entities.Article", b =>
@@ -480,7 +527,6 @@ namespace Blog.DataAccess.Migrations
                         .HasColumnType("text");
 
                     b.Property<string>("Email")
-                        .IsRequired()
                         .HasMaxLength(256)
                         .HasColumnType("character varying(256)");
 

@@ -1,6 +1,6 @@
 namespace Blog.Entities.DTOs;
 
-public class BaseDto
+public record BaseDto
 {
     public Guid Id { get; set; }
 }

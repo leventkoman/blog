@@ -1,0 +1,136 @@
+2024-05-28 21:26:14.2832 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:26:14.2998 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:26:14.3249 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:26:14.3291 Info Configuration initialized.
+2024-05-28 21:28:10.7375 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:28:10.7544 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:28:10.7811 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:28:10.7855 Info Configuration initialized.
+2024-05-28 21:31:04.8369 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:31:04.8532 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:31:04.8789 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:31:04.8834 Info Configuration initialized.
+2024-05-28 21:33:11.3791 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:33:11.3947 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:33:11.4226 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:33:11.4276 Info Configuration initialized.
+2024-05-28 21:36:12.2826 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:36:12.2993 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:36:12.3299 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:36:12.3345 Info Configuration initialized.
+2024-05-28 21:37:47.1416 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-28 21:37:47.1583 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-28 21:37:47.1859 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-28 21:37:47.1905 Info Configuration initialized.
+2024-05-29 21:37:17.1513 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:37:17.1601 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:37:17.1916 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:37:17.1959 Info Configuration initialized.
+2024-05-29 21:37:17.9283 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 21:37:17.9304 Info LogFactory has been closed.
+2024-05-29 21:39:28.2038 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:39:28.2126 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:39:28.2433 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:39:28.2474 Info Configuration initialized.
+2024-05-29 21:39:28.6359 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 21:39:28.6377 Info LogFactory has been closed.
+2024-05-29 21:40:08.7596 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:40:08.7686 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:40:08.8002 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:40:08.8045 Info Configuration initialized.
+2024-05-29 21:40:09.5929 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 21:40:09.5948 Info LogFactory has been closed.
+2024-05-29 21:48:28.9615 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:48:28.9779 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:48:29.0095 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:48:29.0142 Info Configuration initialized.
+2024-05-29 21:55:10.3406 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:55:10.3570 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:55:10.3891 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:55:10.3937 Info Configuration initialized.
+2024-05-29 21:56:53.6443 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:56:53.6610 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:56:53.6948 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:56:53.6995 Info Configuration initialized.
+2024-05-29 21:59:01.0953 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 21:59:01.1128 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 21:59:01.1459 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 21:59:01.1508 Info Configuration initialized.
+2024-05-29 22:03:16.4035 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:03:16.4198 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:03:16.4514 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:03:16.4562 Info Configuration initialized.
+2024-05-29 22:05:38.5433 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:05:38.5586 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:05:38.5923 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:05:38.5969 Info Configuration initialized.
+2024-05-29 22:08:40.4997 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:08:40.5166 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:08:40.5502 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:08:40.5549 Info Configuration initialized.
+2024-05-29 22:15:03.3837 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:15:03.3997 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:15:03.4319 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:15:03.4368 Info Configuration initialized.
+2024-05-29 22:16:21.0208 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:16:21.0299 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:16:21.0622 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:16:21.0666 Info Configuration initialized.
+2024-05-29 22:16:21.8545 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:16:21.8563 Info LogFactory has been closed.
+2024-05-29 22:16:39.5122 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:16:39.5213 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:16:39.5528 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:16:39.5569 Info Configuration initialized.
+2024-05-29 22:16:40.0493 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:16:40.0513 Info LogFactory has been closed.
+2024-05-29 22:18:10.9820 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:18:10.9910 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:18:11.0239 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:18:11.0283 Info Configuration initialized.
+2024-05-29 22:18:11.7910 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:18:11.7928 Info LogFactory has been closed.
+2024-05-29 22:18:22.0236 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:18:22.0321 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:18:22.0633 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:18:22.0675 Info Configuration initialized.
+2024-05-29 22:18:22.5530 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:18:22.5549 Info LogFactory has been closed.
+2024-05-29 22:21:07.4436 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:21:07.4524 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:21:07.4834 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:21:07.4880 Info Configuration initialized.
+2024-05-29 22:21:07.7718 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:21:07.7735 Info LogFactory has been closed.
+2024-05-29 22:22:21.9247 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:22:21.9332 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:22:21.9643 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:22:21.9684 Info Configuration initialized.
+2024-05-29 22:22:22.7229 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:22:22.7246 Info LogFactory has been closed.
+2024-05-29 22:22:31.8579 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-05-29 22:22:31.8661 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-05-29 22:22:31.8993 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-05-29 22:22:31.9036 Info Configuration initialized.
+2024-05-29 22:22:32.4167 Info AppDomain Shutting down. LogFactory closing...
+2024-05-29 22:22:32.4184 Info LogFactory has been closed.
+2024-06-01 20:01:58.2190 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-06-01 20:01:58.2362 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-06-01 20:01:58.2501 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-06-01 20:01:58.2547 Info Configuration initialized.
+2024-06-01 20:46:25.1901 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-06-01 20:46:25.2064 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-06-01 20:46:25.2276 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-06-01 20:46:25.2320 Info Configuration initialized.
+2024-06-01 20:52:50.2904 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-06-01 20:52:50.3073 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-06-01 20:52:50.3284 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-06-01 20:52:50.3329 Info Configuration initialized.
+2024-06-01 21:20:28.9008 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-06-01 21:20:28.9193 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-06-01 21:20:28.9405 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-06-01 21:20:28.9449 Info Configuration initialized.
+2024-06-01 22:02:34.2834 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-06-01 22:02:34.2999 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-06-01 22:02:34.3265 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=/Users/leventkoman/RiderProjects/Blog/Blog.WebAPI/nlog.config
+2024-06-01 22:02:34.3309 Info Configuration initialized.

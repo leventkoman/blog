@@ -1,4 +1,6 @@
+using Blog.DataAccess.Config;
 using Blog.Entities.Entities;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using File = Blog.Entities.Entities.File;
@@ -21,6 +23,16 @@ public class DataContext : IdentityDbContext<User, Role, Guid>
     public DbSet<Slider> Sliders { get; set; }
     public DbSet<Tag> Tags { get; set; }
     public DbSet<ViewInfo> ViewInfos { get; set; }
+
+    protected override void OnModelCreating(ModelBuilder builder)
+    {
+        base.OnModelCreating(builder);
+
+    builder.Entity<IdentityUserLogin<Guid>>()
+        .HasKey(l => new { l.LoginProvider, l.ProviderKey });
+
+        builder.ApplyConfiguration(new AboutConfig());
+    }
 
     public override Task<int> SaveChangesAsync(CancellationToken cancellationToken = new CancellationToken())
     {

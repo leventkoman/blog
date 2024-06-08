@@ -25,7 +25,10 @@ namespace Blog.WebAPI.Controllers
 
         [HttpGet]
         public async Task<IActionResult> Get() {
-            return Ok(await _articleService.GetAllAsync());
+            var article = await _articleService.GetAllAsync();
+            var articleDto = _mapper.Map<List<ArticleForDetailDto>>(article);
+
+            return Ok(articleDto);
         }
 
         [HttpGet("{id}")]
@@ -33,8 +36,8 @@ namespace Blog.WebAPI.Controllers
             var article = await _articleService.GetByIdAsync(id);
             if (article == null) return NotFound();
 
-            // TODO add DTO for return data
-            return Ok(article);
+            var articleDetailDto = _mapper.Map<ArticleForDetailDto>(article);
+            return Ok(articleDetailDto);
         }
 
         [HttpPost]
